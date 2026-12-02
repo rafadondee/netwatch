@@ -1,0 +1,18 @@
+# FICTIONAL TEST DATA - NOT A REAL LOG. Hosts, users and IPs are invented.
+# IPs come from documentation ranges (RFC 5737): 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24.
+2026-11-27T10:00:01.100000-03:00 lab-server sshd[2001]: Failed password for root from 203.0.113.10 port 40001 ssh2
+2026-11-27T10:00:20.200000-03:00 lab-server sshd[2002]: Failed password for root from 203.0.113.10 port 40002 ssh2
+2026-11-27T10:00:45.300000-03:00 lab-server sshd[2003]: Failed password for root from 203.0.113.10 port 40003 ssh2
+2026-11-27T10:01:10.400000-03:00 lab-server sshd[2004]: Failed password for admin from 203.0.113.10 port 40004 ssh2
+2026-11-27T10:01:30.500000-03:00 lab-server sshd[2005]: Failed password for admin from 203.0.113.10 port 40005 ssh2
+2026-11-27T10:02:55.600000-03:00 lab-server sshd-session[2006]: Failed password for ubuntu from 203.0.113.10 port 40006 ssh2
+2026-11-27T10:05:00.000000-03:00 lab-server CRON[2100]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-27T10:06:12.000000-03:00 lab-server sshd[2200]: Accepted password for rafa from 192.0.2.20 port 50100 ssh2
+2026-11-27T10:07:00.000000-03:00 lab-server sshd[2300]: Invalid user oracle from 192.0.2.55 port 60001
+2026-11-27T10:07:02.000000-03:00 lab-server sshd[2300]: Failed password for invalid user oracle from 192.0.2.55 port 60001 ssh2
+2026-11-27T10:08:00.000000-03:00 lab-server sshd[2301]: Invalid user test from 192.0.2.55 port 60002
+2026-11-27T10:08:03.000000-03:00 lab-server sshd[2301]: Failed password for invalid user test from 192.0.2.55 port 60002 ssh2
+Nov 27 11:15:01 lab-server sshd[3001]: Failed password for root from 198.51.100.7 port 41001 ssh2
+Nov 27 11:30:01 lab-server sshd[3002]: Failed password for root from 198.51.100.7 port 41002 ssh2
+Nov 27 11:45:01 lab-server sshd[3003]: Failed password for root from 198.51.100.7 port 41003 ssh2
+Nov 27 11:46:00 lab-server sshd[3004]: Connection closed by authenticating user root 198.51.100.7 port 41003 [preauth]
